@@ -1,0 +1,1 @@
+count the students who are young and not failing

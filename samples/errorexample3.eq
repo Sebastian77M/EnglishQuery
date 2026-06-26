@@ -1,0 +1,1 @@
+list salary of the students who are young
